@@ -14,7 +14,7 @@ dependencies = [
 package-mode = true
 
 [tool.poetry.dependencies]
-my-helper-kit = {git = "https://github.com/amithasarath/my-helper-kit.git", rev = "2c3b2af325952704bce0a68cedbd9cd0da306199" }
+my-helper-kit = {git = "https://github.com/amithasarath/my-helper-kit.git", rev = "63745fa9ad8d04cb87059a9f9d73338d181bc230" }
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
